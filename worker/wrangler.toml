@@ -4,4 +4,4 @@ compatibility_date = "2026-12-22"
 
 [vars]
 OPENAI_MODEL = "gpt-6.3-astra"
-ALLOWED_ORIGIN = "https://srkrajay222-spec.github.io"
+ALLOWED_ORIGIN = "https://digvijayadav-shopnow.github.io"
