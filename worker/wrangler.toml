@@ -1,1 +1,7 @@
+name = "shiv-ai-api"
+main = "index.js"
+compatibility_date = "2026-12-22"
 
+[vars]
+OPENAI_MODEL = "gpt-6.3-astra"
+ALLOWED_ORIGIN = "https://srkrajay222-spec.github.io"
